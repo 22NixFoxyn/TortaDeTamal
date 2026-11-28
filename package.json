@@ -1,0 +1,14 @@
+{
+  "name": "tortadetamal",
+  "version": "1.0.0",
+  "description": "Bot de WhatsApp TortaDeTamal creado por Nix",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.8",
+    "pino": "^9.5.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
